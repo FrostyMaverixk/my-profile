@@ -1,0 +1,20 @@
+# Local CMS & secret files (never commit keys)
+cms.json
+secrets.json
+*.env
+*.jks
+*.keystore
+key.properties
+
+# Flutter / Dart build artifacts
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# IDE files
+.idea/
+*.iml
